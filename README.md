@@ -113,8 +113,7 @@ Next:
 Built by [Your name], a UK-based solo founder and designer.
 
 - Website: [www.inkdroppay.com](https://www.inkdroppay.com)
-- X: [@yourhandle]
-- Email: [you@example.com]
+- Email: [Designsos2024@gmail.com](mailto:Designsos2024@gmail.com)
 
 ---
 
