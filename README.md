@@ -110,7 +110,7 @@ Next:
 
 ## Contact
 
-Built by [Your name], a UK-based solo founder and designer.
+Built by Dele, a UK-based solo founder and designer.
 
 - Website: [www.inkdroppay.com](https://www.inkdroppay.com)
 - Email: [Designsos2024@gmail.com](mailto:Designsos2024@gmail.com)
